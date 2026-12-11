@@ -1,0 +1,8 @@
+[package]
+name = "sip-digest"
+description = "SIP/HTTP Digest authentication with MD5 (RFC 2617, RFC 3261 section 22). No dependencies."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

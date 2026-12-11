@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sip-msg",
+    "crates/sip-digest",
+    "crates/sdp-lite",
+    "crates/sip-tx",
+    "crates/sip-core",
+    "crates/sip-registration",
+    "crates/jni-lite",
+    "crates/sip-jni",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

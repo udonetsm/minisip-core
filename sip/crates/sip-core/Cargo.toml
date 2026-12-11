@@ -1,0 +1,46 @@
+[package]
+name = "sip-core"
+description = "SIP user-agent core (registration, outgoing call, REFER transfer) as a platform independent state machine over abstract ports."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sip-msg = { path = "../sip-msg" }
+sip-digest = { path = "../sip-digest" }
+sdp-lite = { path = "../sdp-lite" }
+sip-tx = { path = "../sip-tx" }
+
+[[test]]
+name = "build-test"
+path = "tests/build-test.rs"
+test = false
+
+# crates/sip-core/Cargo.toml
+[[test]]
+name = "register-test"
+path = "tests/register-test.rs"
+test = false
+
+# crates/sip-core/Cargo.toml
+[[test]]
+name = "invite-test"
+path = "tests/invite-test.rs"
+test = false
+
+# crates/sip-core/Cargo.toml
+[[test]]
+name = "refer-test"
+path = "tests/refer-test.rs"
+test = false
+
+# crates/sip-core/Cargo.toml
+[[test]]
+name = "dialog-test"
+path = "tests/dialog-test.rs"
+test = false
+
+[[test]]
+name = "core-test"
+path = "tests/core-test.rs"
+test = false

@@ -1,0 +1,16 @@
+# Rust / Cargo artifacts
+**/target/
+**/*.rs.bk
+**/*jni*
+**/*.iml
+# Patch & Diff files
+*.diff
+*.patch
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db

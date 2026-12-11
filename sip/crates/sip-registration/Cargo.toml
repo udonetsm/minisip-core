@@ -1,0 +1,6 @@
+[package]
+name = "sip-registration"
+description = "Registration status book-keeping for a SIP account as a pure state machine. No dependencies."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
